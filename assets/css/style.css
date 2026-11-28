@@ -352,10 +352,10 @@ em{font-style:italic}
 }
 
 /* ===== v5 SECTION 2 — Gentlemen composition ===== */
-.gentlemen{background:#f4f4f2;position:relative;overflow:hidden;padding:110px 20px 90px}
+.gentlemen{background:#f2f2f0;position:relative;overflow:hidden;padding:110px 20px 90px}
 .gentle-inner{max-width:880px;margin:0 auto;text-align:center;position:relative;z-index:2}
-.brush-wrap{position:absolute;left:-70px;top:50%;transform:translateY(-54%);height:min(96%,900px);z-index:1;perspective:900px;pointer-events:auto}
-.brush-img{height:100%;width:auto;display:block;filter:drop-shadow(18px 24px 24px rgba(20,18,16,.25));will-change:transform}
+.brush-wrap{position:absolute;left:-14%;top:-5%;height:112%;z-index:1;perspective:900px;pointer-events:auto}
+.brush-img{height:100%;width:auto;display:block;will-change:transform;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent 99%);mask-image:linear-gradient(to right,#000 80%,transparent 99%)}
 .seal{width:132px;margin:0 auto}
 .seal svg{width:100%;height:auto;display:block}
 .seal-text{font:600 10.5px var(--sans);letter-spacing:.24em;fill:#7a5c14}
@@ -371,7 +371,7 @@ em{font-style:italic}
 .stroke-cta:hover svg{transform:scale(1.03) rotate(-.4deg)}
 .stroke-cta svg{transition:transform .5s var(--expo)}
 .gentlemen .services{margin:64px auto 0;max-width:640px;text-align:left}
-@media(max-width:929px){ .brush-wrap{left:-120px;opacity:.35;height:70%} .gentle-inner{max-width:94vw} }
+@media(max-width:929px){ .brush-wrap{left:-38%;opacity:.4;height:86%;top:2%} .gentle-inner{max-width:94vw} }
 
 /* ===== v5 SECTION 3 — Our Barbers ===== */
 .masters{position:relative;overflow:hidden;background:#17110d;padding:110px 20px 120px;color:#f3efe9}
