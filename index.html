@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
 
@@ -100,30 +100,69 @@
   </section>
 
 
-  <!-- DIPTYCH EDITO -->
-  <section class="edito" id="craft">
-    <div class="edito-grid">
-      <h2 class="edito-title reveal-lines">
-        <span class="line"><em><span>Premium cuts</span></em></span>
-        <span class="line"><em><span>of a</span> <span class="up"><span>modern</span></span></em></span>
-        <span class="line"><em><span class="up"><span>barbershop.</span></span></em></span>
-      </h2>
-      <div class="edito-text">
-        <p class="uptitle">your most important look <span class="up">deserves</span> to be worn with honor.</p>
-        <p class="body">Men of Honor opened its doors on 18 November 2026 in downtown DeLand. Every service is finished with precision and detail — haircuts, beard trims &amp; shaping, hot towel shaves, and kids cuts for all ages.</p>
-        <a class="btn-roll" href="tel:+13863430529"><span class="btn-roll-copy"><span>Book your appointment</span><span>Book your appointment</span></span></a>
+  <!-- EDITO / SECTION 2 — Gentlemen composition (Buddy's image, 2026-11-28) -->
+  <section class="edito gentlemen" id="craft">
+    <div class="brush-wrap" id="brushWrap"><img class="brush-img" src="assets/img/brush.jpg" alt="Classic shaving brush with a black handle"></div>
+    <div class="gentle-inner">
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7c877"/><stop offset=".5" stop-color="#c39a3b"/><stop offset="1" stop-color="#e9d18a"/></linearGradient>
+            <path id="sealcirc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
+            <pattern id="pole" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><rect width="8" height="8" fill="#f4efe6"/><rect width="4" height="8" fill="#a33327"/></pattern>
+          </defs>
+          <polygon points="60,4 84,14 106,36 116,60 106,84 84,106 60,116 36,106 14,84 4,60 14,36 36,14" fill="url(#gold)"/>
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#8a6a1f" stroke-width="1"/>
+          <text class="seal-text"><textPath href="#sealcirc">MEN OF HONOR &#8226; BARBER SHOP &#8226; DELAND FL &#8226;</textPath></text>
+          <rect x="52" y="34" width="16" height="46" rx="8" fill="url(#pole)" stroke="#8a6a1f"/>
+          <rect x="52" y="34" width="16" height="7" rx="3.5" fill="#8a6a1f"/>
+          <rect x="52" y="73" width="16" height="7" rx="3.5" fill="#8a6a1f"/>
+        </svg>
+      </div>
+      <div class="g-divider" aria-hidden="true"><i></i><b></b><i></i></div>
+      <h2 class="g-title" data-words>MEN OF HONOR BARBERSHOP</h2>
+      <p class="g-text" data-reveal>Men of Honor opened its doors on 18 November 2026 at 214 N Woodland Blvd in downtown DeLand — a barbershop built the old way, on class, respect and honor, where a man can sit down, slow down, and leave sharper than he came in.</p>
+      <p class="g-text" data-reveal>Premium cuts for modern men: haircuts, beard trims &amp; shaping, hot towel shaves, and kids cuts for all ages. Veterans, military, police, firefighters and healthcare workers always receive 25% off — serving those who protect us is also an honor.</p>
+      <p class="g-line" data-reveal>Prices by phone, on request, or in the shop.</p>
+      <a class="stroke-cta" href="tel:+13863430529" data-reveal>
+        <svg viewBox="0 0 520 92" preserveAspectRatio="none" aria-hidden="true"><path d="M8 52 C60 30 150 40 250 34 C360 28 460 38 512 30 C500 52 508 58 496 70 C400 84 220 78 110 80 C50 81 14 74 4 66 C10 60 4 58 8 52 Z" fill="#141210"/></svg>
+        <span>Book an appointment now</span>
+      </a>
+      <div class="services" data-reveal>
+        <p class="services-label">( In the chair )</p>
+        <ul class="services-list">
+          <li><span>Haircuts</span><span class="sv-note">Precision cuts, styled to finish</span></li>
+          <li><span>Beard trims &amp; shaping</span><span class="sv-note">Lines kept sharp, shape kept yours</span></li>
+          <li><span>Hot towel shaves</span><span class="sv-note">The classic straight-razor ritual</span></li>
+          <li><span>Kids cuts</span><span class="sv-note">For all ages, first chair to first day</span></li>
+        </ul>
       </div>
     </div>
-    <ul class="services">
-      <li><span>Haircuts</span><span class="svc-arrow">→</span></li>
-      <li><span>Beard trims &amp; shaping</span><span class="svc-arrow">→</span></li>
-      <li><span>Hot towel shaves</span><span class="svc-arrow">→</span></li>
-      <li><span>Kids cuts — all ages</span><span class="svc-arrow">→</span></li>
-    </ul>
-    <figure class="edito-portrait"><img src="assets/img/cut2.jpg" alt="Barber finishing a cut" data-parallax="10"></figure>
-    <div class="diptych">
-      <figure class="diptych-a"><img src="assets/img/interior.jpg" alt="Inside Men of Honor — chairs and brick wall" data-parallax="10"></figure>
-      <figure class="diptych-b"><img src="assets/img/beard.jpg" alt="Barber finishing a fade by hand" data-parallax="-8"></figure>
+  </section>
+
+  <!-- SECTION 3 — OUR BARBERS (Buddy's image, 2026-11-28) -->
+  <section class="masters" id="barbers">
+    <img class="masters-bg" src="assets/img/interior.jpg" alt="" aria-hidden="true">
+    <div class="masters-shade"></div>
+    <div class="masters-inner">
+      <h2 class="masters-title" data-words>Our Barbers</h2>
+      <div class="masters-row" data-reveal-group>
+        <article class="master-card">
+          <figure><img src="assets/img/cut2.jpg" alt="Abrahan Martinez at work in the shop"></figure>
+          <h3>Abrahan Martinez</h3>
+          <p>Founder &amp; Barber</p>
+        </article>
+        <article class="master-card">
+          <figure><img src="assets/img/barber2.jpg" alt="Beard work in the chair"></figure>
+          <h3>The Craft</h3>
+          <p>Hot towel shaves &amp; beard work</p>
+        </article>
+        <article class="master-card hire">
+          <figure><img src="assets/img/beard.jpg" alt="A fresh fade, finished"></figure>
+          <h3>Join the team</h3>
+          <p>Now hiring professional barbers — Florida license &amp; experience. <a href="tel:+13863430529">Call the shop</a></p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -280,6 +319,6 @@
 <script src="assets/js/lenis.min.js"></script>
 <script src="assets/js/gsap.min.js"></script>
 <script src="assets/js/ScrollTrigger.min.js"></script>
-<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
