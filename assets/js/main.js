@@ -196,6 +196,57 @@
   /* Refresh after every asset settles (skill best practice) */
   window.addEventListener("load", function(){ ScrollTrigger.refresh(); });
 
+  /* ---------- v3 MOTION: scrub word reveals (words grey -> full while scrolling) ---------- */
+  document.querySelectorAll(".scrub-words").forEach(function(block){
+    if (block.closest(".stepper")) return; /* stepper headline has its own pinned scrub below */
+    var words = block.querySelectorAll(".line > em > span");
+    gsap.fromTo(words, { opacity: 0.14 }, {
+      opacity: 1, stagger: 0.12, ease: "none",
+      scrollTrigger: { trigger: block, start: "top 85%", end: "bottom 45%", scrub: true }
+    });
+  });
+
+  /* Manifesto-style scrub for the essence title */
+  document.querySelectorAll(".large-title h2 .line > em > span, .gallery-title .line > em > span").forEach(function(s){
+    gsap.fromTo(s, { opacity: 0.15 }, {
+      opacity: 1, ease: "none",
+      scrollTrigger: { trigger: s, start: "top 92%", end: "top 55%", scrub: true }
+    });
+  });
+
+  /* ---------- v3 MOTION: clip-path image reveals on enter ---------- */
+  document.querySelectorAll(".diptych figure, .collage figure, .grid figure, .quote-photo, .edito-portrait").forEach(function(fig, i){
+    gsap.fromTo(fig, { clipPath: "inset(14% 7% 14% 7%)", scale: 0.985 }, {
+      clipPath: "inset(0% 0% 0% 0%)", scale: 1, duration: 1.25, ease: "power3.out", delay: (i % 4) * 0.08,
+      scrollTrigger: { trigger: fig, start: "top 88%", once: true }
+    });
+  });
+
+  /* ---------- v3 MOTION: portrait + hero scale scrub, section fades for text blocks ---------- */
+  gsap.fromTo(".edito-portrait img", { scale: 1.18 }, {
+    scale: 1, ease: "none",
+    scrollTrigger: { trigger: ".edito-portrait", start: "top bottom", end: "bottom top", scrub: true }
+  });
+  gsap.utils.toArray(".services li, .final-lines, .footer-nav a, .stepper-sub").forEach(function(el, i){
+    gsap.fromTo(el, { y: 34, opacity: 0 }, {
+      y: 0, opacity: 1, duration: 0.9, ease: "power3.out", delay: (i % 4) * 0.07,
+      scrollTrigger: { trigger: el, start: "top 92%", once: true }
+    });
+  });
+
+  /* Footer giant wordmark rises in */
+  gsap.fromTo(".footer-brand", { yPercent: 34, opacity: 0.25 }, {
+    yPercent: 0, opacity: 1, ease: "none",
+    scrollTrigger: { trigger: ".footer", start: "top bottom", end: "top 35%", scrub: true }
+  });
+
+  /* Stepper headline words whiten with progress (Vero: greying/whitening words) */
+  var headWords = document.querySelectorAll(".stepper-head .line > em > span");
+  gsap.fromTo(headWords, { opacity: 0.25 }, {
+    opacity: 1, stagger: 0.5, ease: "none",
+    scrollTrigger: { trigger: ".stepper", start: "top top", end: "+=300%", scrub: true }
+  });
+
   /* ---------- Footer email capture -> mailto to the shop ---------- */
   document.getElementById("captureForm").addEventListener("submit", function(e){
     e.preventDefault();

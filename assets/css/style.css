@@ -271,3 +271,25 @@ em{font-style:italic}
 
 /* v3 motion: marquee row sized for the -50% loop */
 .wordmark-row{width:max-content;max-width:none}
+
+/* ===== v3 motion + content (Buddy: all motion missing) ===== */
+.services{list-style:none;max-width:900px;margin:80px auto 0;width:100%}
+.services li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:20px 4px;border-top:1px solid var(--grey-300);font:400 clamp(24px,3.4vw,44px)/1.1 var(--serif);cursor:pointer}
+.services li:last-child{border-bottom:1px solid var(--grey-300)}
+.services .svc-arrow{transition:transform .5s var(--ease-out-quint)}
+.services li:hover .svc-arrow{transform:translateX(10px)}
+.hiring{max-width:1728px;margin:0 auto;padding:40px 20px 130px;text-align:center;display:flex;flex-direction:column;align-items:center}
+@media(min-width:930px){.hiring{padding:60px 30px 170px}}
+.hiring h2{font:400 2.875rem/1.05 var(--serif);margin-bottom:26px}
+@media(min-width:930px){.hiring h2{font-size:5rem}}
+.hiring .uptitle{margin-bottom:20px}
+/* scrub word reveal (Vero stepper/manifesto: words grey -> full as you scroll) */
+.scrub-words .w{opacity:.14;transition:none}
+/* image clip reveal state */
+.clip-reveal{clip-path:inset(12% 6% 12% 6%);will-change:clip-path,transform}
+/* wordmark marquee */
+.wordmark-row{display:inline-block;padding-left:0;animation:marquee 22s linear infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gallery{overflow:hidden}
+.grid figure img{transition:transform 1s var(--ease-out-expo)}
+.grid figure:hover img{transform:scale(1.05)}
