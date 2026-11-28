@@ -77,6 +77,9 @@
     if (menuOpen) lenis.stop(); else lenis.start();
   });
 
+  /* Hero progress bar (reference video-progress slot, bottom-left) */
+  gsap.to("#heroProgress", { width: "100%", duration: 14, ease: "none", repeat: -1 });
+
   /* Scroll cue fades out on scroll (reference: .8s ease-out-quart) */
   var cue = document.getElementById("scrollCue");
   ScrollTrigger.create({

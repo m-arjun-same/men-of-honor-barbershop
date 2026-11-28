@@ -22,12 +22,13 @@
 
 <!-- HEADER -->
 <header class="header" id="header">
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <span class="diamond">&#9670;</span>
+    <span class="menu-btn-mask"><span class="menu-btn-copy"><span>Menu</span><span>Close</span></span></span>
+  </button>
   <a class="logo" href="#top">Men <em>of</em> Honor</a>
   <div class="header-right">
     <a class="pill pill-ghost" href="tel:+13863430529">Book your appointment</a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-      <span class="menu-btn-copy"><span>Menu</span><span>Menu</span></span>
-    </button>
   </div>
 </header>
 
@@ -35,17 +36,18 @@
 <nav class="menu" id="menu" aria-hidden="true">
   <div class="menu-inner">
     <ul class="menu-links">
-      <li><a href="#top"><span>Home</span><span>Home</span></a></li>
-      <li><a href="#craft"><span>The Craft</span><span>The Craft</span></a></li>
-      <li><a href="#process"><span>Process</span><span>Process</span></a></li>
-      <li><a href="#gallery"><span>Gallery</span><span>Gallery</span></a></li>
-      <li><a href="#visit"><span>Visit</span><span>Visit</span></a></li>
+      <li><a href="#top"><i>I</i><span>Home</span><span>Home</span></a></li>
+      <li><a href="#craft"><i>II</i><span>The Craft</span><span>The Craft</span></a></li>
+      <li><a href="#process"><i>III</i><span>Process</span><span>Process</span></a></li>
+      <li><a href="#gallery"><i>IV</i><span>Gallery</span><span>Gallery</span></a></li>
+      <li><a href="#visit"><i>V</i><span>Visit</span><span>Visit</span></a></li>
     </ul>
     <div class="menu-contact">
       <p class="menu-label">Contact:</p>
       <a href="tel:+13863430529">(386) 343-0529</a>
       <a href="mailto:menofhonor1llc@gmail.com">menofhonor1llc@gmail.com</a>
       <p>214 N Woodland Blvd, DeLand, FL 32720</p>
+      <p class="menu-legals">FAQ &nbsp;·&nbsp; Terms &amp; Conditions &nbsp;·&nbsp; Privacy Policy</p>
     </div>
   </div>
 </nav>
@@ -56,14 +58,14 @@
   <section class="hero" id="hero">
     <div class="hero-media"><img src="assets/img/hero.jpg" alt="Barber giving a straight-razor shave" data-parallax="14"></div>
     <div class="hero-content">
-      <p class="hero-brand">Men of Honor — DeLand, Florida</p>
+      <p class="hero-wordmark">Men <em>of</em> Honor</p>
       <h1 class="hero-title reveal-lines">
-        <span class="line"><em><span>where</span></em></span>
-        <span class="line"><em><span>your</span> <span class="up"><span>cut</span></span></em></span>
-        <span class="line"><em><span>becomes</span></em></span>
-        <span class="line"><em><span class="up"><span>honor.</span></span></em></span>
+        <span class="line"><em><span>where</span> <span>your</span> <span class="up"><span>cut</span></span></em></span>
+        <span class="line"><em><span>becomes</span> <span class="up"><span>honor.</span></span></em></span>
       </h1>
+      <p class="hero-brand">DeLand, Florida — Est. 18 November 2026</p>
     </div>
+    <div class="hero-progress" aria-hidden="true"><span id="heroProgress"></span></div>
     <div class="scroll-cue" id="scrollCue" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 9l8 8 8-8"/></svg>
     </div>
@@ -83,6 +85,7 @@
         <a class="btn-roll" href="tel:+13863430529"><span class="btn-roll-copy"><span>Book your appointment</span><span>Book your appointment</span></span></a>
       </div>
     </div>
+    <figure class="edito-portrait"><img src="assets/img/cut2.jpg" alt="Barber finishing a cut" data-parallax="10"></figure>
     <div class="diptych">
       <figure class="diptych-a"><img src="assets/img/interior.jpg" alt="Inside Men of Honor — chairs and brick wall" data-parallax="10"></figure>
       <figure class="diptych-b"><img src="assets/img/beard.jpg" alt="Barber finishing a fade by hand" data-parallax="-8"></figure>
@@ -127,24 +130,27 @@
 
   <!-- DISCOVER (Vero DressDiscover: image + POI markers + swapping text) -->
   <section class="discover">
-    <div class="discover-media">
-      <img src="assets/img/interior.jpg" alt="The shop floor at 214 N Woodland Blvd" data-parallax="8">
-      <div class="poi" style="--y:26%"><span class="poi-i">01</span><span class="poi-t">214 N Woodland Blvd — downtown DeLand</span></div>
-      <div class="poi" style="--y:52%"><span class="poi-i">02</span><span class="poi-t">Opened 18 November 2026</span></div>
-      <div class="poi" style="--y:78%"><span class="poi-i">03</span><span class="poi-t">Led by Abrahan Martinez</span></div>
+    <div class="collage">
+      <figure class="c1"><img src="assets/img/interior.jpg" alt="The shop floor at 214 N Woodland Blvd" data-parallax="6"></figure>
+      <figure class="c2"><img src="assets/img/beard.jpg" alt="Fade finished by hand" data-parallax="-6"></figure>
+      <figure class="c3"><img src="assets/img/shave.jpg" alt="The tools of the trade" data-parallax="8"></figure>
+      <figure class="c4"><img src="assets/img/portrait.jpg" alt="Clipper work at the neckline" data-parallax="-8"></figure>
+      <figure class="c5"><img src="assets/img/barber2.jpg" alt="Beard trim in black and white" data-parallax="6"></figure>
+      <figure class="c6"><img src="assets/img/kids.jpg" alt="A cut in progress" data-parallax="-6"></figure>
     </div>
     <div class="discover-text">
       <h2 class="reveal-lines">
         <span class="line"><em><span>A cut is</span> <span class="up"><span>worn</span></span></em></span>
         <span class="line"><em><span>every day.</span></em></span>
       </h2>
-      <p class="body">You wear your cut out the door and everywhere after it. It deserves to be made properly. Men of Honor works by appointment through Booksy, with every step of the visit guided personally — from the first consultation to the final check in the mirror.</p>
+      <p class="body">214 N Woodland Blvd, downtown DeLand — opened 18 November 2026, led by Abrahan Martinez. You wear your cut out the door and everywhere after it. It deserves to be made properly. Men of Honor works by appointment through Booksy, with every step of the visit guided personally — from the first consultation to the final check in the mirror.</p>
       <a class="btn-roll" href="#process"><span class="btn-roll-copy"><span>Discover our process</span><span>Discover our process</span></span></a>
     </div>
   </section>
 
   <!-- LARGE QUOTE -->
   <section class="quote">
+    <figure class="quote-photo"><img src="assets/img/barber2.jpg" alt="Beard trim, black and white" data-parallax="6"></figure>
     <div class="quote-inner">
       <blockquote class="reveal-lines">
         <span class="line"><em><span>“Serving those</span></em></span>
@@ -164,12 +170,16 @@
     </h2>
     <p class="wordmark-row" aria-hidden="true">Honor Honor Honor Honor Honor Honor Honor Honor</p>
     <div class="grid">
-      <figure><img src="assets/img/beard.jpg" alt="Fade finished by hand" data-parallax="6"></figure>
-      <figure><img src="assets/img/barber2.jpg" alt="Beard trim in black and white" data-parallax="-6"></figure>
-      <figure><img src="assets/img/shave.jpg" alt="The tools of the trade" data-parallax="6"></figure>
-      <figure><img src="assets/img/kids.jpg" alt="A cut in progress" data-parallax="-6"></figure>
+      <figure><img src="assets/img/beard.jpg" alt="Fade finished by hand" data-parallax="6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/barber2.jpg" alt="Beard trim in black and white" data-parallax="-6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/shave.jpg" alt="The tools of the trade" data-parallax="6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/kids.jpg" alt="A cut in progress" data-parallax="-6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/interior.jpg" alt="Chairs and brick wall" data-parallax="6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/clippers.jpg" alt="Scissor work over the crown" data-parallax="-6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/portrait.jpg" alt="Clipper work at the neckline" data-parallax="6"><span class="wm">Honor</span></figure>
+      <figure><img src="assets/img/cut2.jpg" alt="The finishing touches" data-parallax="-6"><span class="wm">Honor</span></figure>
     </div>
-    <div class="gallery-cta"><a class="btn-roll" href="#visit"><span class="btn-roll-copy"><span>Visit the shop</span><span>Visit the shop</span></span></a></div>
+    <div class="gallery-cta"><a class="btn-roll" href="#visit"><span class="btn-roll-copy"><span>Explore the gallery</span><span>Explore the gallery</span></span></a></div>
   </section>
 
   <!-- FINAL CTA (Vero Reassurance) -->
@@ -180,6 +190,7 @@
       <span class="line"><em><span>police, firefighters</span></em></span>
       <span class="line"><em><span>&amp; healthcare workers.</span></em></span>
     </p>
+    <div class="coin" aria-hidden="true">MH</div>
     <h2 class="reveal-lines">
       <span class="line"><em><span>Your chair is</span> <span class="up"><span>waiting</span></span></em></span>
       <span class="line"><em><span>We'd be honored to cut it with you.</span></em></span>
@@ -216,7 +227,7 @@
   </div>
   <div class="footer-base">
     <p>© 2026 Men of Honor Barbershop LLC — DeLand, Florida</p>
-    <p>Opened 18 November 2026</p>
+    <p>Opened 18 November 2026 · Credits</p>
   </div>
 </footer>
 
