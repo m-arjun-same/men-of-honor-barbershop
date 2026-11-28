@@ -369,7 +369,7 @@ em{font-style:italic}
 .stroke-cta:hover svg{transform:scale(1.03) rotate(-.4deg)}
 .stroke-cta svg{transition:transform .5s var(--expo)}
 .gentlemen .services{margin:64px auto 0;max-width:640px;text-align:left}
-@media(max-width:929px){ .brush-wrap{left:-38%;opacity:.4;height:86%;top:2%} .gentle-inner{max-width:94vw} }
+@media(max-width:929px){ .gentle-inner{max-width:94vw} }
 
 /* ===== v5 SECTION 3 — Our Barbers ===== */
 .masters{position:relative;overflow:hidden;background:#17110d;padding:110px 20px 120px;color:#f3efe9}
