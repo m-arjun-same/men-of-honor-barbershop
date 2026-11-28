@@ -53,7 +53,7 @@
     tl.fromTo(".hero-strip", { yPercent: -100 }, { yPercent: 0, duration: 1, ease: "power4.inOut" }, 0)
       .fromTo(".hero-book", { xPercent: 100 }, { xPercent: 0, duration: 1, ease: "power4.inOut" }, 0)
       .fromTo(".hero-man-wrap", { x: -70, opacity: 0 }, { x: 0, opacity: 1, duration: 1.3 }, 0.15)
-      .to(".hb-in", { y: 0, duration: 1.15, stagger: 0.13, ease: "power4.out" }, 0.35)
+      .fromTo(".hb-in", { yPercent: 112 }, { yPercent: 0, duration: 1.15, stagger: 0.13, ease: "power4.out" }, 0.35)
       .fromTo(".stamp", { scale: 0, rotate: -40 }, { scale: 1, rotate: 0, duration: 0.9, ease: "back.out(1.6)" }, 0.9)
       .fromTo(".hero-sub", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 }, 1.0)
       .fromTo(".hero-card", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9 }, 1.05)
