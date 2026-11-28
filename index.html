@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
 </head>
 <body>
 
@@ -54,22 +54,51 @@
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-media"><img src="assets/img/hero.jpg" alt="Barber giving a straight-razor shave" data-parallax="14"></div>
-    <div class="hero-content">
-      <p class="hero-wordmark">Men <em>of</em> Honor</p>
-      <h1 class="hero-title reveal-lines">
-        <span class="line"><em><span>where</span> <span>your</span> <span class="up"><span>cut</span></span></em></span>
-        <span class="line"><em><span>becomes</span> <span class="up"><span>honor.</span></span></em></span>
+  <!-- HERO — YES-template composition (Buddy's image, 2026-11-28) -->
+  <section class="hero yes-hero" id="hero">
+    <aside class="hero-strip" aria-hidden="true">
+      <span class="strip-mono">M<em>of</em>H</span>
+      <span class="strip-vert">Men of Honor — Barber Shop in DeLand</span>
+      <span class="strip-page">01 <i>/</i> 05</span>
+    </aside>
+    <div class="hero-stage">
+      <div class="hero-man-wrap"><img class="hero-man" src="assets/img/hero-man.jpg" alt="Bearded man with a fresh Men of Honor cut, in profile"></div>
+      <h1 class="hero-big" aria-label="Class, respect, honor">
+        <span class="hb-line"><span class="hb-in">Class</span></span>
+        <span class="hb-line hb-low"><span class="hb-in">respect</span></span>
+        <span class="hb-line hb-low"><span class="hb-in">honor</span></span>
       </h1>
-      <p class="hero-brand">DeLand, Florida — Est. 18 November 2026</p>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <text><textPath href="#circ">MEN OF HONOR • DELAND • FLORIDA • EST 2026 • </textPath></text></svg>
+        <span class="stamp-core">&#9986;</span>
+      </div>
+      <p class="hero-sub">Men of Honor — Barber Shop in DeLand</p>
+      <div class="hero-card" id="heroCard">
+        <div class="hc-slides">
+          <div class="hc-slide active"><p>&ldquo;Serving those who protect us is also an honor.&rdquo;</p><p class="hc-name">Abrahan Martinez — Founder</p></div>
+          <div class="hc-slide"><p>Premium cuts for modern men — haircuts, beard trims &amp; shaping, hot towel shaves, kids cuts.</p><p class="hc-name">The Craft</p></div>
+          <div class="hc-slide"><p>25% off for veterans, military, police officers, firefighters &amp; healthcare workers.</p><p class="hc-name">For those who serve</p></div>
+        </div>
+        <div class="hc-controls">
+          <button id="hcPrev" aria-label="Previous">&lt; Back</button>
+          <button id="hcNext" aria-label="Next">Next &gt;</button>
+        </div>
+        <span class="hc-badge">25%<small>OFF</small></span>
+      </div>
+      <div class="hero-find">
+        <p class="hf-label">Find us:</p>
+        <p>214 N Woodland Blvd<br>DeLand, FL 32720</p>
+      </div>
+      <div class="hero-video">
+        <video id="heroVideo" src="assets/video/shave-window.mp4" autoplay muted loop playsinline poster="assets/img/hero.jpg"></video>
+        <span class="hv-label">The craft</span>
+        <button class="hv-btn" id="hvBtn" aria-label="Play or pause the film">&#10073;&#10073;</button>
+      </div>
     </div>
-    <div class="hero-progress" aria-hidden="true"><span id="heroProgress"></span></div>
-    <div class="scroll-cue" id="scrollCue" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 9l8 8 8-8"/></svg>
-    </div>
+    <a class="hero-book" href="tel:+13863430529"><span>Book an appointment</span><i></i><b></b></a>
   </section>
+
 
   <!-- DIPTYCH EDITO -->
   <section class="edito" id="craft">
@@ -123,7 +152,7 @@
         <div class="step-text"><p class="step-kicker">01 — Book</p><h3>Book your chair</h3><p>Appointments run through Booksy, or call the shop at (386) 343-0529. Every commission begins with a conversation about the cut you want.</p></div>
       </div>
       <div class="step" data-step="1">
-        <img src="assets/img/portrait.jpg" alt="Clipper work at the neckline">
+        <video class="step-video" src="assets/video/shop-film.mp4" autoplay muted loop playsinline poster="assets/img/portrait.jpg"></video>
         <div class="step-text"><p class="step-kicker">02 — The craft</p><h3>Sit down. We work.</h3><p>Haircuts, beard trims &amp; shaping, hot towel shaves and kids cuts — premium cuts for modern men, finished exactly as they were planned.</p></div>
       </div>
       <div class="step" data-step="2">
@@ -251,6 +280,6 @@
 <script src="assets/js/lenis.min.js"></script>
 <script src="assets/js/gsap.min.js"></script>
 <script src="assets/js/ScrollTrigger.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=4"></script>
 </body>
 </html>
