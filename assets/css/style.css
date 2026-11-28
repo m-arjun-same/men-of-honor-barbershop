@@ -309,7 +309,7 @@ em{font-style:italic}
 .hb-in{display:inline-block}
 .hb-low{text-transform:lowercase}
 
-.stamp{position:absolute;z-index:3;right:23%;top:19%;width:104px;height:104px;color:#3d342c}
+.stamp{position:absolute;z-index:3;right:14%;top:19%;width:104px;height:104px;color:#3d342c}
 .stamp svg{width:100%;height:100%;animation:spin 18s linear infinite}
 .stamp text{font:500 8.2px var(--sans);letter-spacing:.18em;fill:#3d342c;text-transform:uppercase}
 .stamp-core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
@@ -394,8 +394,8 @@ em{font-style:italic}
 .menu-links a:hover .rollwrap span{transform:translateY(-1.02em)}
 
 /* v5.2 hero headline — template crop: huge, tight, staggered left, letters tuck behind the portrait */
-.hero-big{left:29%;top:13%;font-size:clamp(72px,11.5vw,186px);line-height:.86;letter-spacing:-.01em}
+.hero-big{left:44%;top:13%;font-size:clamp(72px,11.5vw,186px);line-height:.86;letter-spacing:-.01em}
 .hb-line:nth-child(1){margin-left:.48em}
 .hb-line:nth-child(2){margin-left:0}
 .hb-line:nth-child(3){margin-left:.1em}
-@media(max-width:929px){ .hero-big{left:4%;top:42%;font-size:clamp(58px,17vw,96px)} }
+@media(max-width:929px){ .hero-big{left:15%;top:44%;font-size:clamp(58px,17vw,96px)} }
