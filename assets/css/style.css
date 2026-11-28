@@ -387,3 +387,8 @@ em{font-style:italic}
 .master-card p{font-size:.86rem;color:#cfc6ba;margin-top:7px;line-height:1.55}
 .master-card p a{color:#e8b64c;text-decoration:underline}
 @media(max-width:929px){ .masters-row{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto} }
+
+/* v5.1 menu roll fix: spans stack inside a clipped wrapper (flex row was showing both) */
+.rollwrap{display:block;overflow:hidden;height:1.02em}
+.rollwrap span{display:block;transition:transform .55s var(--ease-out-quint)}
+.menu-links a:hover .rollwrap span{transform:translateY(-1.02em)}
