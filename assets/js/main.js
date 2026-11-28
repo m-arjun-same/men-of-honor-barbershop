@@ -89,8 +89,8 @@
   /* ---------- Continuous parallax (reference Parallax: natural / inverse) ---------- */
   document.querySelectorAll("[data-parallax]").forEach(function(img){
     var amt = parseFloat(img.getAttribute("data-parallax")) || 10;
-    gsap.fromTo(img, { yPercent: -amt / 2 }, {
-      yPercent: amt / 2, ease: "none",
+    gsap.fromTo(img, { yPercent: -amt / 2, scale: 1.18 }, {
+      yPercent: amt / 2, scale: 1.02, ease: "none",
       scrollTrigger: { trigger: img.closest("section, figure, div"), start: "top bottom", end: "bottom top", scrub: true }
     });
   });
@@ -120,6 +120,81 @@
              .fromTo(step.querySelector(".step-text"), { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, "s" + i + "+=0.45")
              .to({}, { duration: 0.7 });
   });
+
+
+  /* ---------- MOTION PASS (GSAP ScrollTrigger skill: scrub for scroll-linked,
+     toggleActions/batch for discrete reveals, refresh after load) ---------- */
+
+  /* Every photo: clip-path curtain reveal as it enters, staggered in batches */
+  gsap.set("figure img", { clipPath: "inset(0 0 0 0)" });
+  document.querySelectorAll("figure").forEach(function(f){
+    gsap.fromTo(f, { clipPath: "inset(100% 0 0 0)" }, {
+      clipPath: "inset(0% 0 0 0)", duration: 1.15, ease: "power4.inOut",
+      scrollTrigger: { trigger: f, start: "top 88%", once: true }
+    });
+  });
+
+  /* Hero leaves like Vero: content rises + fades, photo keeps drifting */
+  gsap.to(".hero-content", {
+    yPercent: -14, opacity: 0.15, ease: "none",
+    scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+  });
+
+  /* Section titles: gentle scrub scale as they cross centre */
+  document.querySelectorAll(".large-title h2, .gallery-title").forEach(function(t){
+    gsap.fromTo(t, { scale: 0.92, y: 40 }, {
+      scale: 1, y: 0, ease: "none",
+      scrollTrigger: { trigger: t, start: "top 95%", end: "top 45%", scrub: 0.6 }
+    });
+  });
+
+  /* Stepper headline: words light up one by one across the pin (Vero greying/whitening) */
+  var headSpans = document.querySelectorAll(".stepper-head .line > em > span");
+  gsap.set(headSpans, { opacity: 0.22, y: 0, transform: "none" });
+  document.querySelector(".stepper-head .reveal-lines").classList.add("is-visible");
+  gsap.to(headSpans, {
+    opacity: 1, stagger: 0.5, ease: "none",
+    scrollTrigger: { trigger: ".stepper", start: "top top", end: "+=200%", scrub: true }
+  });
+
+  /* Quote: photo curtain + author rises after the lines */
+  gsap.fromTo(".quote-author", { y: 30, opacity: 0 }, {
+    y: 0, opacity: 1, duration: 0.9, ease: "power3.out",
+    scrollTrigger: { trigger: ".quote", start: "top 60%", once: true }
+  });
+
+  /* Wordmark row: true infinite marquee */
+  gsap.to(".wordmark-row", { xPercent: -50, duration: 22, ease: "none", repeat: -1 });
+
+  /* Final coin: spins in like Vero's medallion */
+  gsap.fromTo(".coin", { rotateY: -160, scale: 0.6, opacity: 0 }, {
+    rotateY: 0, scale: 1, opacity: 1, duration: 1.2, ease: "power3.out",
+    scrollTrigger: { trigger: ".final", start: "top 65%", once: true }
+  });
+
+  /* Footer wordmark: slow horizontal drift on scrub */
+  gsap.fromTo(".footer-brand", { xPercent: -3 }, {
+    xPercent: 0, ease: "none",
+    scrollTrigger: { trigger: ".footer", start: "top bottom", end: "top 30%", scrub: true }
+  });
+
+  /* Header: slides away scrolling down, returns scrolling up (Vero header keyframes) */
+  var header = document.getElementById("header");
+  ScrollTrigger.create({
+    start: 120,
+    onUpdate: function(self){
+      gsap.to(header, { yPercent: self.direction === 1 ? -110 : 0, duration: 0.5, ease: "power3.out", overwrite: "auto" });
+    }
+  });
+
+  /* Menu links stagger in when the menu opens */
+  var menuTl = gsap.timeline({ paused: true })
+    .fromTo(".menu-links li", { y: 56, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.07, duration: 0.7, ease: "power3.out" })
+    .fromTo(".menu-contact", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, "-=0.4");
+  menuBtn.addEventListener("click", function(){ if (menuOpen) menuTl.restart(); });
+
+  /* Refresh after every asset settles (skill best practice) */
+  window.addEventListener("load", function(){ ScrollTrigger.refresh(); });
 
   /* ---------- Footer email capture -> mailto to the shop ---------- */
   document.getElementById("captureForm").addEventListener("submit", function(e){
