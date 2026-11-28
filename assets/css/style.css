@@ -399,3 +399,16 @@ em{font-style:italic}
 .hb-line:nth-child(2){margin-left:0}
 .hb-line:nth-child(3){margin-left:.1em}
 @media(max-width:929px){ .hero-big{left:15%;top:44%;font-size:clamp(58px,17vw,96px)} }
+
+/* v6.2: brush small at the side only; services list removed from section 2; mobile fit */
+.brush-wrap{left:-5%;top:23%;height:56%}
+@media(max-width:929px){
+  .brush-wrap{left:-26%;top:auto;bottom:4%;height:38%;opacity:.32}
+  .hero-card{bottom:18%}
+  .hero-video{bottom:1.8%}
+  .hero-sub{bottom:34%}
+  .gentle-inner{padding:0 6px}
+  .g-title{font-size:clamp(32px,9.4vw,44px)}
+  .masters{padding:80px 16px 90px}
+  body{overflow-x:clip}
+}
