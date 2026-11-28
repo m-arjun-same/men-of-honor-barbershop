@@ -354,8 +354,6 @@ em{font-style:italic}
 /* ===== v5 SECTION 2 — Gentlemen composition ===== */
 .gentlemen{background:#f2f2f0;position:relative;overflow:hidden;padding:110px 20px 90px}
 .gentle-inner{max-width:880px;margin:0 auto;text-align:center;position:relative;z-index:2}
-.brush-wrap{position:absolute;left:-14%;top:-5%;height:112%;z-index:1;perspective:900px;pointer-events:auto}
-.brush-img{height:100%;width:auto;display:block;will-change:transform;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent 99%);mask-image:linear-gradient(to right,#000 80%,transparent 99%)}
 .seal{width:132px;margin:0 auto}
 .seal svg{width:100%;height:auto;display:block}
 .seal-text{font:600 10.5px var(--sans);letter-spacing:.24em;fill:#7a5c14}
@@ -401,14 +399,24 @@ em{font-style:italic}
 @media(max-width:929px){ .hero-big{left:15%;top:44%;font-size:clamp(58px,17vw,96px)} }
 
 /* v6.2: brush small at the side only; services list removed from section 2; mobile fit */
-.brush-wrap{left:-5%;top:23%;height:56%}
 @media(max-width:929px){
-  .brush-wrap{left:-26%;top:auto;bottom:4%;height:38%;opacity:.32}
-  .hero-card{bottom:18%}
+    .hero-card{bottom:18%}
   .hero-video{bottom:1.8%}
   .hero-sub{bottom:34%}
   .gentle-inner{padding:0 6px}
   .g-title{font-size:clamp(32px,9.4vw,44px)}
   .masters{padding:80px 16px 90px}
   body{overflow-x:clip}
+}
+
+/* v6.3: brush REMOVED (Buddy); hero headline fully clear of the portrait */
+.hero-big{left:51%;font-size:clamp(70px,10.5vw,168px)}
+@media(max-width:929px){
+  .hero-man-wrap{height:46%;top:5%;bottom:auto}
+  .hero-big{left:6%;top:52%;font-size:clamp(54px,16.5vw,88px)}
+  .hero-sub{display:none}
+  .hero-card{left:4%;bottom:2%;width:53vw;padding:16px 16px 12px;min-height:0}
+  .hc-slide p{font-size:.78rem}
+  .hero-video{right:13%;bottom:2%;width:33vw}
+  .stamp{top:6%}
 }

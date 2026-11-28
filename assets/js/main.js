@@ -308,28 +308,8 @@
   });
 })();
 
-  /* ---------- v5: brush 3D hover + scroll-in, masters bg parallax ---------- */
+  /* ---------- v5/v6.3: masters bg parallax + seal in (brush removed) ---------- */
   (function(){
-    var wrap = document.getElementById("brushWrap");
-    if (wrap) {
-      var img = wrap.querySelector(".brush-img");
-      gsap.fromTo(wrap, { x: -140, rotate: -5, opacity: 0 }, { x: 0, rotate: 0, opacity: 1, duration: 1.4, ease: "power3.out",
-        scrollTrigger: { trigger: ".gentlemen", start: "top 75%" } });
-      gsap.to(img, { y: -14, duration: 2.6, ease: "sine.inOut", yoyo: true, repeat: -1 });
-      if (window.matchMedia("(pointer:fine)").matches) {
-        var qx = gsap.quickTo(img, "rotationY", { duration: 0.7, ease: "power3.out" }),
-            qy = gsap.quickTo(img, "rotationX", { duration: 0.7, ease: "power3.out" });
-        gsap.set(img, { transformPerspective: 900 });
-        wrap.addEventListener("mousemove", function(e){
-          var r = wrap.getBoundingClientRect();
-          qx(((e.clientX - r.left) / r.width - 0.5) * 26);
-          qy(-((e.clientY - r.top) / r.height - 0.5) * 18);
-        });
-        wrap.addEventListener("mouseleave", function(){ qx(0); qy(0); });
-      }
-      gsap.to(wrap, { yPercent: 6, ease: "none",
-        scrollTrigger: { trigger: ".gentlemen", start: "top bottom", end: "bottom top", scrub: true } });
-    }
     var mbg = document.querySelector(".masters-bg");
     if (mbg) gsap.fromTo(mbg, { yPercent: -8 }, { yPercent: 0, ease: "none",
       scrollTrigger: { trigger: ".masters", start: "top bottom", end: "bottom top", scrub: true } });
