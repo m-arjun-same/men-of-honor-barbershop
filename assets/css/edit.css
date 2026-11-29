@@ -1,0 +1,26 @@
+/* Edit mode only — scoped under body.edit-mode, no effect on the normal site */
+body.edit-mode #loader{display:none!important}
+body.edit-mode .stepper{height:auto!important}
+body.edit-mode .stepper-sticky{position:relative!important;height:auto!important;overflow:visible!important}
+body.edit-mode .step{position:relative!important;opacity:1!important;visibility:visible!important;height:65vh;margin-bottom:24px;clip-path:none!important}
+body.edit-mode .step img{transform:none!important}
+body.edit-mode img{transform:none!important}
+.edit-btn{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:60;
+  background:#b98a2f;color:#fff;font:600 .8rem/1 "Archivo",Arial,sans-serif;letter-spacing:.04em;
+  padding:10px 16px;border-radius:999px;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.45);
+  white-space:nowrap;border:2px solid rgba(255,255,255,.85)}
+.edit-btn:hover{background:#96700f}
+.edit-btn.changed{background:#1d7a34}
+.edit-btn input{display:none}
+.edit-bg-btn{left:auto;right:16px;top:76px;bottom:auto;transform:none}
+.edit-bar{position:fixed;left:0;right:0;bottom:0;z-index:200;background:#141210;color:#f4efe6;
+  padding:12px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+  font:400 .88rem/1.4 "Archivo",Arial,sans-serif;border-top:2px solid #b98a2f}
+.edit-bar input[type=password]{flex:1 1 220px;padding:10px;border-radius:8px;border:1px solid #555;background:#fff;color:#141210}
+.edit-bar button,.edit-bar a{background:#b98a2f;color:#fff;border:none;padding:10px 18px;border-radius:999px;
+  font-weight:600;cursor:pointer;text-decoration:none;font-size:.88rem}
+.edit-bar button:disabled{opacity:.45;cursor:not-allowed}
+.edit-bar .exit{background:#333}
+.edit-bar .status{flex:1 1 100%;font-size:.82rem;color:#cfc6ba}
+.edit-bar .status.ok{color:#7ddb8f}.edit-bar .status.err{color:#ff9a94}
+body.edit-mode{padding-bottom:120px}
